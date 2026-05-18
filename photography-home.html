@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/reset.css" media="screen" rel="stylesheet">
+    <link href="css/styles.css" media="screen" rel="stylesheet">
+    <title>Home | History Within Frames</title>
+</head>
+<body>
+<div class="container"> 
+    <header> 
+        <nav class="navbar">
+            <h1 class="logo"><a href="index.html">History Within Frames</a></h1>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="photography-home.html" class="active">Home</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="night.html">Night Shots</a></li>
+                <li><a href="myworks.html">My Works</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>From Copper Plates to Split-Second Visuals</h2>
+            <hr>
+            <p>Welcome to my History of Photography webpage! Here you will find a range of information from the innovation timeline to the composition of shots. If you didn't know, we currently take more photos every 120 seconds than those that were taken in the ENTIRE 19th century. Crazy right? While now we just press a button and an image is saved, every digital snapshot taken today traces their composition all the way back to an eight-hour wait time on a rooftop in France.</p>
+            <hr>
+        </section>
+
+        <section class="gallerynav">
+            <div class="card">   
+                <img src="images/oldestphoto-large.webp" 
+                     srcset="images/oldestphoto-small.webp 480w, images/oldestphoto-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="First permanent photograph by Joseph Nicéphore Niépce from 1826">
+                <h3>The Beginning</h3>
+                <p>From 8-hour wait times to instant digital masterpieces. Check out how the first images were made.</p>
+                <a href="timeline.html" class="btn">View Timeline</a>
+            </div>
+
+            <div class="card">
+                <img src="images/nightcamera-large.webp" 
+                     srcset="images/nightcamera-small.webp 480w, images/nightcamera-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="A modern camera capturing a night scene via long exposure">
+                <h3>Night Vision</h3>
+                <p>The thought process behind how we learned to see in the dark, from flash powder to high ISO values.</p>
+                <a href="night.html" class="btn">See the Night</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+         <h4><a href="index.html"></a></h4>
+         <p class="site-footer">Images sourced from open-license digital collections under public domain licensing.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</div>  
+</body>
+</html>

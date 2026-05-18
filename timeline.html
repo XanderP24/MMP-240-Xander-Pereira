@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/reset.css" media="screen" rel="stylesheet">
+    <link href="css/styles.css" media="screen" rel="stylesheet">
+    <title>Timeline | History Within Frames</title>
+</head>
+<body>
+<div class="container"> 
+    <header> 
+        <nav class="navbar">
+            <h1 class="logo"><a href="index.html">History Within Frames</a></h1>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="photography-home.html">Home</a></li>
+                <li><a href="timeline.html" class="active">Timeline</a></li>
+                <li><a href="night.html">Night Shots</a></li>
+                <li><a href="myworks.html">My Works</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h2>The Evolution of the Shutter</h2>
+        <hr>
+        <section class="gallerynav">
+            <div class="card">
+                <img src="images/oldestphoto-large.webp" 
+                     srcset="images/oldestphoto-small.webp 480w, images/oldestphoto-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="First permanent photograph by Joseph Nicéphore Niépce from 1826">
+                <h3>1826: The Heliograph</h3>
+                <p>The world's oldest surviving photograph, captured by Joseph Nicéphore Niépce from his window in France. Using a bitumen-coated pewter plate and a technique called "camera obscura", the process required a lengthy eight-hour exposure time, causing the sun to illuminate both sides of the courtyard simultaneously.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/daguerre-large.webp" 
+                     srcset="images/daguerre-small.webp 480w, images/daguerre-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="Historical Daguerreotype studio portrait sample from 19th century">
+                <h3>1839: The Daguerreotype</h3>
+                <p>An authentic 19th-century Daguerreotype studio portrait. Because the early chemical process required exposure times lasting several minutes, subjects had to remain completely motionless for proper exposure stability. To prevent motion blur, photographers often utilized hidden mechanical headrests to keep subjects still.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/kodak1988-large.webp" 
+                     srcset="images/kodak1988-small.webp 480w, images/kodak1988-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="Original boxy Kodak camera system from 1888">
+                <h3>1888: The Kodak Barrel</h3>
+                <p>George Eastman revolutionized the entire media landscape by introducing the first simplified box camera pre-loaded with a flexible 100-exposure paper film roll. This permanently shifted photography away from expensive, complex studio setups and put snapshot capabilities directly into the hands of everyday consumers.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/leica1925-large.webp" 
+                     srcset="images/leica1925-small.webp 480w, images/leica1925-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="Classic vintage Leica I 35mm film camera from 1925">
+                <h3>1925: The 35mm Revolution</h3>
+                <p>Built by Oskar Barnack, the compact Leica I introduced standardized 35mm cinema film to still photography. Because the camera body was small enough to fit into a pocket, photographers could seamlessly carry it anywhere to document real-life news, candid daily interactions, and human emotion on the move.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/dslr-large.webp" 
+                     srcset="images/dslr-small.webp 480w, images/dslr-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="Professional modern DSLR digital camera body next to a vintage SLR">
+                <h3>1999: The Digital Age</h3>
+                <p>The launch of commercial Digital SLR systems marked the main transition from physical darkrooms to instant electronic workflows. By swapping plastic film canisters for silicon light sensors and removable memory cards, photographers gained the ability to immediately review, delete, and digitally transfer high-resolution media across the globe.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/mirrorless-large.webp" 
+                     srcset="images/mirrorless-small.webp 480w, images/mirrorless-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="A modern mirrorless camera sensor exposed without a lens">
+                <h3>2013: The Mirrorless Shift</h3>
+                <p>Modern mirrorless cameras completely eliminated the loud mechanical internal mirror boxes and optical viewfinders used in older camera models. By allowing light to hit the electronic sensor directly, engineering designs opened the door for completely silent electronic shutters, compact body frames, and real-time subject tracking.</p>
+            </div>
+        </section>
+    </main> 
+
+    <footer>
+         <h4><a href="index.html"></a></h4>
+         <p class="site-footer">Images sourced from open-license digital collections under public domain licensing.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+        menuToggle.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+    </script>
+</div>  
+</body>
+</html>

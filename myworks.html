@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/reset.css" media="screen" rel="stylesheet">
+    <link href="css/styles.css" media="screen" rel="stylesheet">
+    <title>My Works | History Within Frames</title>
+</head>
+<body>
+<div class="container"> 
+    <header> 
+        <nav class="navbar">
+            <h1 class="logo"><a href="index.html">History Within Frames</a></h1>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="photography-home.html">Home</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="night.html">Night Shots</a></li>
+                <li><a href="myworks.html" class="active">My Works</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h2>My Works</h2>
+        <hr>
+        <section class="gallerynav">
+            <div class="card">
+                <img src="images/work1-large.webp" 
+                     srcset="images/work1-small.webp 480w, images/work1-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="Sun flare cutting through NYC street with cyclists moving past urban architecture">
+                <h3>Urban Radiance</h3>
+                <p>An exploration of high-intensity natural glare cutting directly through industrial New York City infrastructure. This composition balances the raw, kinetic movement of passing street cyclists against the stark geometric weight of wire fencing and historic architectural backgrounds.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/work2-large.webp" 
+                     srcset="images/work2-small.webp 480w, images/work2-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="Vibrant orange tiger lilies framed against a clean white textured background wall">
+                <h3>Botanical Framing</h3>
+                <p>Capturing organic color contrast within structured community environments. By utilizing a controlled depth of field, the rich, saturated orange tones of blooming tiger lilies are isolated against a neutral, highly textured white wall, bridging the line between nature and design layout.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/work3-large.webp" 
+                     srcset="images/work3-small.webp 480w, images/work3-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="Close-up action shot of an artist painting a canvas during a live community showcase event">
+                <h3>Kreative Canvas Capture</h3>
+                <p>A documentary-style event photography framing that focuses entirely on hands-on artistic execution. Captured live during promotional outreach tracking, this shot utilizes tight perspective lines and warm interior lighting to draw viewers straight into the creative workspace lifecycle.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/work4-large.webp" 
+                     srcset="images/work4-small.webp 480w, images/work4-large.webp 1200w"
+                     sizes="(max-width: 767px) 80vw, 40vw"
+                     alt="Synchronized step team executing a high-energy routine under stark stage spotlight illumination">
+                <h3>Rhythmic Motion</h3>
+                <p>Freezing high-energy, explosive choreography within challenging, low-light auditorium environments. This frame requires precise timing and fast shutter control to track clean, synchronized physical synchronization while maintaining rich details within deep background stage shadows.</p>
+            </div>
+        </section>
+    </main> 
+
+    <footer>
+         <h4><a href="index.html"></a></h4>
+         <p class="site-footer">Images sourced from open-license digital collections under public domain licensing.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+        menuToggle.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+    </script>
+</div>  
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/reset.css" media="screen" rel="stylesheet">
+    <link href="css/styles.css" media="screen" rel="stylesheet">
+    <title>About | History Within Frames</title>
+</head>
+<body>
+<div class="container"> 
+    <header> 
+        <nav class="navbar">
+            <h1 class="logo"><a href="index.html">History Within Frames</a></h1>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="photography-home.html">Home</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="night.html">Night Shots</a></li>
+                <li><a href="myworks.html">My Works</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+            </div>
+        </nav>
+    </header> 
+
+    <main>
+        <h2>About the Photographer</h2>
+        <hr>
+        
+        <section class="profile-container">
+            <div class="profile-image-box">
+                <img src="images/me.webp" alt="Xander Pereira Portrait Headshot" class="about-me-img">
+            </div>
+            
+            <div class="profile-caption-box">
+                <p class="bio-text">I am a Digital Marketing student at the Borough of Manhattan Community College with a deep passion for photography and everything to do with it! My work bridges the gap between technical photographic composition and strategic digital asset placement.</p>
+                
+                <p class="objective-text"><strong>Objective:</strong> Digital Marketing student with a strong desire to contribute creative, technical, and organizational skills to visual storytelling. Responsible, timely, and highly adaptable to diverse creative environments.</p>
+                
+                <div class="profile-contact">
+                    <span>Based in Brooklyn, NY</span> | 
+                    <span><a href="mailto:xanderpereira524@gmail.com">xanderpereira524@gmail.com</a></span>
+                </div>
+            </div>
+        </section>
+        
+        <hr> 
+        
+        <section class="resume-details">
+            <h3>Education</h3>
+            <div class="resume-item">
+                <h4>Borough of Manhattan Community College (BMCC)</h4>
+                <p class="resume-sub">A.S. in Digital Marketing | August 2024 – Present (Expected Graduation: May 2026)</p>
+                <ul>
+                    <li>Selected for the competitive <strong>Out in Two Scholarship Program</strong>: dedicated to high-achieving students committed to graduating within two years while maintaining a 3.0+ GPA.</li>
+                    <li>Active member of the <strong>Phi Theta Kappa (PTK)</strong> Honor Society.</li>
+                </ul>
+            </div>
+            
+            <div class="resume-item">
+                <h4>Brooklyn Technical High School</h4>
+                <p class="resume-sub">Media and Communications Major | September 2020 – June 2024</p>
+                <ul>
+                    <li>Assembled comprehensive academic and personal works spanning digital design, animation, and video production.</li>
+                </ul>
+            </div>
+
+            <h3>Professional Experience</h3>
+            <div class="resume-item">
+                <h4>Kreative KArtistry LLC</h4>
+                <p class="resume-sub">Event Assistant & Photographer | January 2021 – Present</p>
+                <ul>
+                    <li>Capture, process, and edit high-quality photographs for live promotional campaigns, website galleries, and online social media outreach.</li>
+                    <li>Organize backend logistics and setup routines for large-scale community events with 100+ active attendees.</li>
+                </ul>
+            </div>
+            
+            <div class="resume-item">
+                <h4>J.P. Morgan Chase & Co.</h4>
+                <p class="resume-sub">Corporate Summer Analyst Intern | July 2024 – August 2024</p>
+                <ul>
+                    <li>Compiled and analyzed crucial departmental metrics to generate workflow efficiency reports within the Corporate and Investment Banking branch.</li>
+                    <li>Provided high-level administrative operational support, built dynamic slide decks, and maintained strict organizational records.</li>
+                </ul>
+            </div>
+
+            <h3>Extracurricular Initiatives</h3>
+            <div class="resume-item">
+                <h4>Development School for Youth Program (All Stars Project, Inc.)</h4>
+                <p class="resume-sub">Program Participant | February 2024 – May 2024</p>
+                <ul>
+                    <li>Engaged in a selective professional development lifecycle to sharpen business leadership expertise, corporate networking capabilities, and presentation skills.</li>
+                </ul>
+            </div>
+            
+            <div class="resume-item">
+                <h4>Organized C.H.A.O.S. Step Team</h4>
+                <p class="resume-sub">Team Member | October 2022 – June 2024</p>
+                <ul>
+                    <li>Collaborated with team elements to choreograph high-energy routine sequences and performed live at major showcase circuits including the NYC Dumbo Drop and Youth Step Nationals.</li>
+                </ul>
+            </div>
+
+            <h3>Technical Skills & Gear</h3>
+            <div class="resume-item skill-grid">
+                <ul>
+                    <li><strong>Creative Credentials:</strong> Adobe Certified Professional in Visual and Video Design</li>
+                    <li><strong>Hardware Systems:</strong> Canon EOS Rebel T6 (18-55mm kit lens, low-light flash setups)</li>
+                    <li><strong>Software Capabilities:</strong> Microsoft 365, Google Workspace, Git Version Control</li>
+                    <li><strong>Interests:</strong> Creative Media Production, Digital Marketing, Lifestyle Photography</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+         <h4><a href="index.html"></a></h4>
+         <p class="site-footer">Images sourced from open-license digital collections under public domain licensing.</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</div>  
+</body>
+</html>

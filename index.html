@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xander's Web Development Portal</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .wrapper {
+            max-width: 650px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 40px 20px;
+            flex: 1 0 auto;
+        }
+        
+        h1 {
+            color: #ff3333;
+            border-bottom: 2px solid #3b0000;
+            padding-bottom: 8px;
+            font-size: 2rem;
+        }
+
+        h2 {
+            color: #ffffff;
+            margin-top: 30px;
+            font-size: 1.5rem;
+        }
+
+        .profile-pic {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #ff3333;
+            margin: 15px 0;
+            display: block;
+        }
+
+        a {
+            color: #ff6666;
+            text-decoration: none;
+            font-weight: bold;
+            word-break: break-word;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 16px 0;
+        }
+
+        footer {
+            background-color: #3b0000;
+            color: #aaaaaa;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.85rem;
+            border-top: 2px solid #ff3333;
+            flex-shrink: 0;
+            width: 100%;
+        }
+
+        @media (max-width: 480px) {
+            .wrapper {
+                padding: 20px 15px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            h2 {
+                font-size: 1.25rem;
+            }
+
+            .profile-pic {
+                width: 110px;
+                height: 110px;
+                margin: 10px 0;
+            }
+
+            li {
+                margin: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <h1>Web Development Class Portal</h1>
+        <p><strong>Created by:</strong> Xander Pereira</p>
+
+        <img src="images/me.webp" alt="Xander's Profile Picture" class="profile-pic">
+
+        <section id="aboutme" class="section"></section>
+        <h2>About Me</h2>
+        <p>
+            Welcome to my homepage for the Spring 2026 session of the MMP 240 course. I am a Digital Marketing major currently in my last semester at BMCC. This page will serve as the homepage for all of the assignments and tasks I complete over the course of the semester. Fun Fact: did you know I share a birthday with NBA Player Tracy McGrady? Now you know!
+        </p>
+
+        <p><strong>Contact Email:</strong> <a href="mailto:xander.pereira001@stu.bmcc.cuny.edu">xander.pereira001@stu.bmcc.cuny.edu</a></p>
+
+        <h2>Course Assignments</h2>
+        <ul>
+            <li>
+            <a href="#aboutme">About Me</a>
+            — will link you to this page in the "About Me" section!
+            </li>
+            
+            <li>
+                <a href="recipeski.html">Recipe Assignment</a>
+                — quick guide on how to make the greatest snack (to me) of all time!
+            </li>
+            <li>
+            <a href="resumeski.html">Resume Assignment</a>
+                — summarization of my work experience, education, and skills!
+            </li>
+            <li>
+                <a href="photography-home.html">Final Project: History Within Frames</a> 
+                — my final project!
+            </li>
+        </ul>
+    </div>
+
+    <footer>
+        <p style="margin: 0;">&copy; 2026 Xander. This website is built for educational purposes as part of a MMP 240 course portfolio.</p>
+    </footer>
+
+</body>
+</html>
